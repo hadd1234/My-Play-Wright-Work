@@ -1,0 +1,4 @@
+This is before all block for mouse hover method
+Before each test launch url
+Hover over the image for additional information
+This execute after each test

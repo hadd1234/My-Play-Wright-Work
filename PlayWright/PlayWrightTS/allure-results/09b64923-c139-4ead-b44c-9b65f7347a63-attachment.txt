@@ -1,0 +1,11 @@
+Navigate to url - https://www.automationexercise.com/
+Get Locator element [href="/login"]
+Click on element locator('[href="/login"]').first()
+Get Locator element [data-qa="login-email"]
+Fill the hadd1234@gmail.com in the textbox
+Get Locator element [data-qa="login-password"]
+Fill the Esop@1234 in the textbox
+Get Locator element [data-qa="login-button"]
+Click on element locator('[data-qa="login-button"]').first()
+Get Locator element [href="/logout"]
+Validate the element locator('[href="/logout"]').first() is visible

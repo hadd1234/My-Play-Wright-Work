@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","7642","@regression Hover Test with Assertion","","Sun Aug 31 08:31:14 IST 2025","passed","Sun Aug 31 08:31:21 IST 2025","These are mouse hover methods","FirstTest.spec.ts","",""
+"","7083","@demo Hover Test with waitForTimeOut","","Sun Aug 31 08:31:06 IST 2025","passed","Sun Aug 31 08:31:13 IST 2025","These are mouse hover methods","FirstTest.spec.ts","",""
+"","4626","@Smoke Hover Test","","Sun Aug 31 08:31:01 IST 2025","passed","Sun Aug 31 08:31:06 IST 2025","These are mouse hover methods","FirstTest.spec.ts","",""
